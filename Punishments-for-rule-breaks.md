@@ -1,4 +1,5 @@
-Punishment Protocol:
+# Punishment Protocol:
+
 infraction 1: losing a random planet or 10% of pops whichever is less.
 
 2: banned from the next campaign 
