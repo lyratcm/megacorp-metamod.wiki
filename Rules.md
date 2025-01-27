@@ -4,11 +4,8 @@ Banned origins
 
 * birchworld
 * ai spawning origins
-
 * Penrose ringworld
-
 * square-world
-
 * interstellar dwellers
 
 
