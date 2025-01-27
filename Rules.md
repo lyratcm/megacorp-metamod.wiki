@@ -1,3 +1,12 @@
+# General rules
+
+* 30 year truce (no diplomatic subjugation during truce)
+* King of the hill: you get 12 times your monthly unity income every year as long as you hold the Galactic Center.
+* No exploits
+* To get bonuses, post in the empathy corner with a confirmation of the second party that you assisted
+* If you lag consistently we will be forced to kick you.
+
+
 # Restrictions on empire design
 
 Banned origins
@@ -36,14 +45,6 @@ Synthetic god
 Galactic Plague
 * May fight ai for the whole game
 * May not infect player empires until at least 1 mid game crisis has been beaten
-
-# general rules
-
-* 30 year truce (no diplomatic subjugation during truce)
-* King of the hill: you get 12 times your monthly unity income every year as long as you hold the Galactic Center.
-* No exploits
-* To get bonuses, post in the empathy corner with a confirmation of the second party that you assisted
-* If you lag consistently we will be forced to kick you.
 
 
 # Punishment Protocol
