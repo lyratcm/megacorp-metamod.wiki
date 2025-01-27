@@ -1,10 +1,10 @@
 Banned origins
 
--birchworld
--ai spawning origins
--penrose ringworld
--square-world
--interstellar dwellers
+*birchworld 
+*ai spawning origins
+*penrose ringworld
+*square-world
+*interstellar dwellers
 
 restricted origins
 
