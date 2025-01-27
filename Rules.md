@@ -30,6 +30,7 @@ restricted civics
 Restricted ascension perks 
 
 * crisis perk cannot be taken before end game start date
+* abyssal secrets can be taken at any time but researched(red tech in physics) until end game
 
 Banned ascension perks 
 * Virtuality
