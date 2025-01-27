@@ -47,6 +47,10 @@ Galactic Plague
 * May not infect player empires until at least 1 mid game crisis has been beaten
 * may take all crisis paths at end game
 
+Gray tempest
+* others may pick origin but not activate crisis
+* can only activate crisis megastructure at start of endgame
+
 
 # Punishment Protocol
 1. losing a random planet or 10% of pops whichever is less.
