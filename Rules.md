@@ -3,7 +3,6 @@
 Banned origins
 
 * birchworld
-
 * ai spawning origins
 
 * Penrose ringworld
