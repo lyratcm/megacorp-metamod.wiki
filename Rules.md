@@ -7,6 +7,7 @@ Banned origins
 -interstellar dwellers
 
 restricted origins
+
 N/A
 
 restricted civics
