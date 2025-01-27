@@ -45,6 +45,7 @@ Synthetic god
 Galactic Plague
 * May fight ai for the whole game
 * May not infect player empires until at least 1 mid game crisis has been beaten
+* may take all crisis paths at end game
 
 
 # Punishment Protocol
