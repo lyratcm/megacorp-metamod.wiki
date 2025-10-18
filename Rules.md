@@ -1,7 +1,7 @@
 # General rules
 
 * 30 year truce (no diplomatic subjugation during truce)
-* War declaration only players only with host approval
+* War declaration after true -layers only with host approval
 * King of the hill: you get 12 times your monthly unity income every year as long as you hold the Galactic Center.
 * No exploits
 * To get bonuses, post in the empathy corner with a confirmation of the second party that you assisted
